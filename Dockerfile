@@ -14,4 +14,4 @@ RUN npm install -g http-server
 EXPOSE 8000
 
 # Step 6: http-server run karo on port 8000
-CMD ["http-server", ".", "-p", "8000"]
+CMD ["http-server", ".", "-p", "8000"]
